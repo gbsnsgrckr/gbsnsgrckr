@@ -7,7 +7,7 @@ Computer science graduate of Arizona State University, and I run
 [Black Canyon Software](https://github.com/BlackCanyonSoftware) — a one-person
 studio in Phoenix.
 
-Nearly everything I build lives in private repositories, so this profile reads
+Most of what I build lives in private repositories, so this profile reads
 quieter than the work is. Here is what is behind it.
 
 ### Vantage
@@ -71,7 +71,8 @@ tonight's phase, and four thousand stars turn at the sidereal rate.
 
 There is no video file and no loop — the scene is computed from your clock and
 your coordinates, so a whole day costs a few hundred kilobytes of shader rather
-than tens of gigabytes of frames, and 0.15% of one CPU core to leave running.
+than tens of gigabytes of frames, and 0.44% of one CPU core across two screens
+to leave running.
 The application is an editor, and a preset is a small file you can change and
 send to someone.
 
@@ -109,5 +110,5 @@ per customer.
 
 ---
 
-Mostly Python; some JavaScript, Java and C#.
+Mostly Python; some JavaScript, Java and TypeScript, and a little C#.
 [blackcanyonsoftware.com](https://www.blackcanyonsoftware.com)

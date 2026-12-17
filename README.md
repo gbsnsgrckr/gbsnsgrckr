@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/gbsnsgrckr/gbsnsgrckr/main/assets/banner-light.svg?v=4" alt="Kyle" width="100%">
 </picture>
 
-Computer science student at Arizona State University, and I run
+Computer science graduate of Arizona State University, and I run
 [Black Canyon Software](https://github.com/BlackCanyonSoftware) — a one-person
 studio in Phoenix.
 
@@ -19,23 +19,28 @@ categorised, and tracked week over week against the game's own patch history.
 
 Three seeds against Elden Ring, on the first run, surfaced *"why is everything
 hostile"* and *"what is poise"* — quest-state confusion and unexplained
-mechanics that no review or Discord thread would have named that plainly. The
-pipeline runs end to end on one game and a small seed set. It is a walking
-skeleton, not a product.
+mechanics that no review or Discord thread would have named that plainly.
 
-### Market Predictor
+The pipeline now runs end to end across fifteen games, harvested twice a day
+from a Raspberry Pi and analysed weekly. It is still not a product: the
+assumption the whole thing rests on — that where a question ranks says
+something about what players need — has been measured and has not passed. The
+first calibrated run found no positive relationship, on a thin sample. That is
+not conclusive either way, and it is the next thing to settle.
+
+### TradeSeer
 
 Cross-sectional equity return forecasting across the S&P 500 and Nasdaq 100.
 It ranks the universe by expected excess return over one, three and five
 trading days rather than guessing at price, because ranking is far more
 learnable than price levels and maps directly onto position sizing.
 
-The backtest is done, 392 tests pass, and the pipeline runs unattended on a
+The backtest is done, 568 tests pass, and the pipeline runs unattended on a
 Raspberry Pi. The out-of-sample record is still filling, and until it is in
 there is nothing to claim. Superseded results stay in the write-up, because
 what was believed and why it was wrong is part of the record.
 
-### ai-suite
+### Can-AI
 
 A complete local AI stack on one machine with no API spend: a single
 OpenAI-compatible endpoint in front of every model, and an orchestrator that

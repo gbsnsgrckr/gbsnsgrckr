@@ -104,7 +104,8 @@ spam is the part that makes it trustworthy.
 Three tiers run cheapest first. A regex parser takes the clean submissions for
 nothing, the model only sees what the parser could not handle, and pricing
 never involves a model at all, because that is arithmetic against a rate card.
-One codebase serves every client; there is never a fork per customer.
+One codebase is built to serve every client, so there is never a fork
+per customer.
 
 ---
 

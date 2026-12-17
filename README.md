@@ -75,6 +75,37 @@ than tens of gigabytes of frames, and 0.15% of one CPU core to leave running.
 The application is an editor, and a preset is a small file you can change and
 send to someone.
 
+### MixMeeter
+
+A mixing desk for Linux audio. Input and output strips with faders, mutes,
+meters and a six-band EQ on each one, a routing matrix for sending any source
+to any destination, and virtual devices that other applications see as
+ordinary hardware.
+
+It drives PipeWire rather than carrying an audio engine of its own, so the
+graph it builds belongs to the system and outlives the window that made it.
+Just started: the domain logic is split from the interface and tested against
+a fake backend, so the parts that decide anything can be tested without a
+sound card.
+
+### Quote-It
+
+Reads the quote requests arriving in a contractor's inbox and turns them into
+draft estimates, flagging the ones a human should look at and ignoring the
+ones that are not requests at all.
+
+The demo runs sixteen emails from a fictional HVAC contractor, built as a
+difficulty curve: clean web forms, ordinary prose, a reply chain quoting its
+own history, a vague symptom with no address, and a supplier's sales pitch.
+Eleven come out as draft estimates, two go to a review queue and three are
+dropped. Anything can generate an invoice — not generating one from a vendor's
+spam is the part that makes it trustworthy.
+
+Three tiers run cheapest first. A regex parser takes the clean submissions for
+nothing, the model only sees what the parser could not handle, and pricing
+never involves a model at all, because that is arithmetic against a rate card.
+One codebase serves every client; there is never a fork per customer.
+
 ---
 
 Mostly Python; some JavaScript, Java and C#.
